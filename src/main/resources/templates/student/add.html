@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>新增学生</title>
+</head>
+<body>
+<h2>新增学生信息</h2>
+<form th:action="@{/student/add}" method="post">
+    <p>学号：<input name="stuId"></p>
+    <p>姓名：<input name="name"></p>
+    <p>性别：<input name="sex"></p>
+    <p>专业：<input name="major"></p>
+    <p>成绩：<input name="score"></p>
+    <button type="submit">提交</button>
+</form>
+<p><a th:href="@{/student/list}">返回列表</a></p>
+</body>
+</html>

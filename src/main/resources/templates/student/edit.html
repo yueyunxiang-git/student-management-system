@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>修改学生</title>
+</head>
+<body>
+<h2>修改学生信息</h2>
+<form th:action="@{/student/update}" method="post">
+    <input type="hidden" name="id" th:value="${stu.id}">
+    <p>学号：<input name="stuId" th:value="${stu.stuId}"></p>
+    <p>姓名：<input name="name" th:value="${stu.name}"></p>
+    <p>性别：<input name="sex" th:value="${stu.sex}"></p>
+    <p>专业：<input name="major" th:value="${stu.major}"></p>
+    <p>成绩：<input name="score" th:value="${stu.score}"></p>
+    <button type="submit">保存修改</button>
+</form>
+<p><a th:href="@{/student/list}">返回列表</a></p>
+</body>
+</html>
